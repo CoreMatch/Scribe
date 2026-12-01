@@ -1,0 +1,656 @@
+{
+  "id": "scribe",
+  "name": "Scribe",
+  "version": "1.0.0",
+  "updated": "2026-12-02",
+  "canonicalPath": "/home/lnb/Desktop/HA/hrpauth/Scribe/brand",
+  "canvas": 1000,
+  "grid": 20,
+  "liveArea": 800,
+  "keyline": "vertical-rect",
+  "stroke": 64,
+  "cornerRadius": 32,
+  "symbol": {
+    "height": 744,
+    "width": 544
+  },
+  "wordmark": {
+    "capHeight": 360,
+    "tracking": 0.0,
+    "outlined": true
+  },
+  "ratio": {
+    "symbolToCap": 2.067,
+    "gap": 0.5
+  },
+  "clearSpace": {
+    "unit": "capHeight",
+    "value": 1.0,
+    "minPx": 4
+  },
+  "minSize": {
+    "horizontal": 160,
+    "horizontalSmall": 96,
+    "stacked": 64,
+    "symbol": 24,
+    "favicon": 16
+  },
+  "colors": {
+    "primary": "#2F6F68",
+    "ink": "#10141A",
+    "paper": "#E9EDF3",
+    "accent": null
+  },
+  "variants": [
+    "primary-color",
+    "mono-black",
+    "reverse-white"
+  ],
+  "files": [
+    {
+      "path": "master/scribe-symbol-master.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "sha256": "2476e0ccaaa496f3afbd2e729dbee68bace1bcd7b966c5dfa78bc19f1db342fd"
+    },
+    {
+      "path": "master/scribe-horizontal-master.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "sha256": "b59f123c2c2a9527ed128ff042876cac6b5ca83a712279c17f24727327435f69"
+    },
+    {
+      "path": "master/scribe-stacked-master.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "sha256": "1d6b76ad37a089046d2ce03833ca70259837caa1d94d174754d9718c2dc1d4dd"
+    },
+    {
+      "path": "svg/scribe-symbol-primary-color.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "sha256": "2476e0ccaaa496f3afbd2e729dbee68bace1bcd7b966c5dfa78bc19f1db342fd"
+    },
+    {
+      "path": "svg/scribe-horizontal-primary-color.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "sha256": "b59f123c2c2a9527ed128ff042876cac6b5ca83a712279c17f24727327435f69"
+    },
+    {
+      "path": "svg/scribe-stacked-primary-color.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "sha256": "1d6b76ad37a089046d2ce03833ca70259837caa1d94d174754d9718c2dc1d4dd"
+    },
+    {
+      "path": "png/scribe-symbol-primary-color-16.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 16,
+      "sha256": "2c0ff24e8087ed8a5c29284e10db230851287920845446ed06a99f58e3b03409"
+    },
+    {
+      "path": "png/scribe-symbol-primary-color-24.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 24,
+      "sha256": "5360e3ac9e3a50b9a4cdbd1ac29be4cd4eb1facd790993af58cd460dec6807dd"
+    },
+    {
+      "path": "png/scribe-symbol-primary-color-32.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 32,
+      "sha256": "2c0931bcf15492aea03f0c6c70edcacabf245f13da260beb1af399eed20f04e8"
+    },
+    {
+      "path": "png/scribe-symbol-primary-color-48.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 48,
+      "sha256": "76c745323a2b172f1cf1df31b0c907257ea7bdfe32c99b100ef2c759a5ed6ff9"
+    },
+    {
+      "path": "png/scribe-symbol-primary-color-64.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 64,
+      "sha256": "bc35f617246cb84190213cab9c119b39cd4a0de963c405b5c0be32fe2b4d64f1"
+    },
+    {
+      "path": "png/scribe-symbol-primary-color-128.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 128,
+      "sha256": "6308c5afbe26d92846e05ef5d6306a3717573650e34f57c81578ed64ba7c7ec3"
+    },
+    {
+      "path": "png/scribe-symbol-primary-color-256.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 256,
+      "sha256": "1bfda9d6a590bd494d3d3e28e59a58e58b3039aea243f45963f4b78a9cf9bc65"
+    },
+    {
+      "path": "png/scribe-symbol-primary-color-512.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 512,
+      "sha256": "9eee55b5a6df57c639ee6db8c9b688281b557d67df737d09e1561483ded94f98"
+    },
+    {
+      "path": "png/scribe-symbol-primary-color-1024.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 1024,
+      "sha256": "f60c6935f0aa9bd96b2e03a687684a7065c77c94365b318af8294a10eed9652c"
+    },
+    {
+      "path": "png/scribe-horizontal-primary-color-96.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 96,
+      "sha256": "bf99b630b69dd278f76cce35b81ec54a3f6ba501ae5419f2548f628cfd997fe8"
+    },
+    {
+      "path": "png/scribe-horizontal-primary-color-160.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 160,
+      "sha256": "f40805647676bacb8b9af65c124695625a18f13df5beef98a131655d4e9a3b8b"
+    },
+    {
+      "path": "png/scribe-horizontal-primary-color-320.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 320,
+      "sha256": "88eaebde485255e6d791f7671b4003c3d0945f9d82ece8aacffbbb10d79014d9"
+    },
+    {
+      "path": "png/scribe-horizontal-primary-color-640.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 640,
+      "sha256": "4f4f332359cad34bc84a5185f8676d2da9e7888da7a95549e6d08011e8da365a"
+    },
+    {
+      "path": "png/scribe-horizontal-primary-color-1280.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": 1280,
+      "sha256": "36f3548aae5ff3c288247e70224f87a782db22ab2b001b3c85c4f5afaec1cfe9"
+    },
+    {
+      "path": "png/scribe-stacked-primary-color-64.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 64,
+      "sha256": "396bde9fd6fa1914d047b670097dd2006b98f70f691872f34bb8ba86c6abf501"
+    },
+    {
+      "path": "png/scribe-stacked-primary-color-96.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 96,
+      "sha256": "02fafefed4665c962f57c873b030434621c1a34e7542d45ef678ea7371a00a40"
+    },
+    {
+      "path": "png/scribe-stacked-primary-color-192.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 192,
+      "sha256": "524115f64a901c880418352900552adfcc15389e9617eb67bc6463ea3253185d"
+    },
+    {
+      "path": "png/scribe-stacked-primary-color-384.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 384,
+      "sha256": "ee867720b871288ed5639de36cd0c8f6c2fcbc2bfac82eb3ed15951fc4df6642"
+    },
+    {
+      "path": "png/scribe-stacked-primary-color-768.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": 768,
+      "sha256": "74550f0d4520fc9050e83bcddcebb06098355e74fae2311073121876404924af"
+    },
+    {
+      "path": "svg/scribe-symbol-mono-black.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "sha256": "88f81dc003fedf7fbcf930368bb2099a0dffb758a5e0cc24cf91f26cdebbae50"
+    },
+    {
+      "path": "svg/scribe-horizontal-mono-black.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "sha256": "338751b2d643c193ef108805502a2a01fd89aac04f6da9391fa3999a3fd7355e"
+    },
+    {
+      "path": "svg/scribe-stacked-mono-black.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "sha256": "2fbb8260d644481f4387242b9dbcba54941dc66a4c12be9b379d4c405935004f"
+    },
+    {
+      "path": "png/scribe-symbol-mono-black-16.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 16,
+      "sha256": "34ed424ef53b162a803b1df9963e9f9ad058773dee5b8a0532791e18c1dbceba"
+    },
+    {
+      "path": "png/scribe-symbol-mono-black-24.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 24,
+      "sha256": "04daa877dd8e3a65944c3a6d2f5f4698ddcb6e0f54ae060393c032b6c0152340"
+    },
+    {
+      "path": "png/scribe-symbol-mono-black-32.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 32,
+      "sha256": "3c9244bb12e2cfa8ba0f7305e9844839b919bf27a75fdda2a8de5036690fe22f"
+    },
+    {
+      "path": "png/scribe-symbol-mono-black-48.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 48,
+      "sha256": "120256a4db313c131ecb6b7940bb2bd0c4d84e348e34c0626314599d78783a54"
+    },
+    {
+      "path": "png/scribe-symbol-mono-black-64.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 64,
+      "sha256": "9861dc20b70afb43fd44b8acd20f4c3ee8f81b0be2ebce4453a0d10c2eacde81"
+    },
+    {
+      "path": "png/scribe-symbol-mono-black-128.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 128,
+      "sha256": "4df3283f88ec89b645607483402a5fba51d48531043d1f553a93cec2010e8f18"
+    },
+    {
+      "path": "png/scribe-symbol-mono-black-256.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 256,
+      "sha256": "d0e826f33d5a7bb5fe1624dbe5cbd3a4a84d0e4ab896e712c85b34db277bb83f"
+    },
+    {
+      "path": "png/scribe-symbol-mono-black-512.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 512,
+      "sha256": "6ecfde369c47ee687130c7abd5c75c8c773cee04c0286860846b7a6bfda88621"
+    },
+    {
+      "path": "png/scribe-symbol-mono-black-1024.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": 1024,
+      "sha256": "1a283cb93a7d459152585de4c7d91b9af2867aa872778311ec27c067b91ca468"
+    },
+    {
+      "path": "png/scribe-horizontal-mono-black-96.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 96,
+      "sha256": "f5956a9ff664182ff3c12b8e5dc104678ef65521c5aebe2c1ee5f242358d88fb"
+    },
+    {
+      "path": "png/scribe-horizontal-mono-black-160.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 160,
+      "sha256": "4d9e12a90ce0e2dbe742f30ba9b116182b26750f672fb3e40edd7ce950d87b3c"
+    },
+    {
+      "path": "png/scribe-horizontal-mono-black-320.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 320,
+      "sha256": "9e568aa1ee042ac2e3e5f740ea9ba5485d885a1c1d884fef7abe684977ea6823"
+    },
+    {
+      "path": "png/scribe-horizontal-mono-black-640.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 640,
+      "sha256": "1f5fff5cd84561733b331739d27d41eef7d8bb9d41ac0a2a5605c0702c228731"
+    },
+    {
+      "path": "png/scribe-horizontal-mono-black-1280.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": 1280,
+      "sha256": "9524e74f780dcd2fcc0f0e52eb35042d6344d43a314b6743645594ca8a73d1f3"
+    },
+    {
+      "path": "png/scribe-stacked-mono-black-64.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 64,
+      "sha256": "99d8f75c4443259ffe775ba944861d09292f5c5a9dd32e55a268efb4d9b4382a"
+    },
+    {
+      "path": "png/scribe-stacked-mono-black-96.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 96,
+      "sha256": "23704c48d30a001432b4fc52eede078c06846dba404f963f7ba557774bbbf05b"
+    },
+    {
+      "path": "png/scribe-stacked-mono-black-192.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 192,
+      "sha256": "38b0db06b924caf13282d3a17893c6eae2ea72cce31f6497159393661d471aa3"
+    },
+    {
+      "path": "png/scribe-stacked-mono-black-384.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 384,
+      "sha256": "b72a45696043fb221602ce0366822357fd7a597428e7283ee4aee97d97c492f8"
+    },
+    {
+      "path": "png/scribe-stacked-mono-black-768.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": 768,
+      "sha256": "5692d00304603fa23e6529770a4c88c255c917d8318b9f87cd0daf3a1845d1f8"
+    },
+    {
+      "path": "svg/scribe-symbol-reverse-white.svg",
+      "type": "svg",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "sha256": "6ea234decf28e409fce7e5ff964847b8a240c0c76c1a477f32a2a5befa2bd1dc"
+    },
+    {
+      "path": "svg/scribe-horizontal-reverse-white.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "sha256": "487ae0f9d4a8bd8ac841e4d0eef72f239a1f39609387e6a0c7681009362142d6"
+    },
+    {
+      "path": "svg/scribe-stacked-reverse-white.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "sha256": "073f2a2c65626176c107f69b241456f2d02dfd491f153b43b972e24d91ff14dd"
+    },
+    {
+      "path": "png/scribe-symbol-reverse-white-16.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 16,
+      "sha256": "45a90d10ff9ca7387e3e9b58957cffd9e3b12f52a3f2774c60d866c6944f0030"
+    },
+    {
+      "path": "png/scribe-symbol-reverse-white-24.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 24,
+      "sha256": "f6eedc84de076354d0571f0a77b68ffc3ef746cb97d3cbeb4b6e0e6e912ea5b8"
+    },
+    {
+      "path": "png/scribe-symbol-reverse-white-32.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 32,
+      "sha256": "74ec8fd2b1eb3d30f8b7a3182f6da2513aed8f0f659b33f12ac8cc976dfee48f"
+    },
+    {
+      "path": "png/scribe-symbol-reverse-white-48.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 48,
+      "sha256": "123dd6891f8ef8d0cedfbd17cd61b1a412edfd1f914cbb7618b5e72345ff96d0"
+    },
+    {
+      "path": "png/scribe-symbol-reverse-white-64.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 64,
+      "sha256": "d7afeefbc07b30f675e201697e7f8743ad6fa423e49c0862009070585636429f"
+    },
+    {
+      "path": "png/scribe-symbol-reverse-white-128.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 128,
+      "sha256": "3eef1a6f31168f6bb94966b2847778596642cc708484418da399491cd8f3fda1"
+    },
+    {
+      "path": "png/scribe-symbol-reverse-white-256.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 256,
+      "sha256": "4f65603a9fd5992829e4a5bd8f31df0c8c9e0449affc20405ea60f37ba83702c"
+    },
+    {
+      "path": "png/scribe-symbol-reverse-white-512.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 512,
+      "sha256": "d408ab3ebacab7c73707fc11bee81c3ad31787cdc307f6252fdf2ce795dfa46d"
+    },
+    {
+      "path": "png/scribe-symbol-reverse-white-1024.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 1024,
+      "sha256": "dcc31dfabc4a7170a279543f0190ec067451aca9d0ab0b1e13f89d9296e9b21d"
+    },
+    {
+      "path": "png/scribe-horizontal-reverse-white-96.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 96,
+      "sha256": "2c9cc82b3fd0d36c324c344deaa3f157849fc932b5d6687065f49e42d02b1520"
+    },
+    {
+      "path": "png/scribe-horizontal-reverse-white-160.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 160,
+      "sha256": "b69ac96eef5df0400ac43ee873f0d5589d8d8afa68a9c8510ed6766feee80516"
+    },
+    {
+      "path": "png/scribe-horizontal-reverse-white-320.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 320,
+      "sha256": "43a25f435ef3d7dcabbb31a098a6e1ae132bf6ce21240b5ae1f29ba386965737"
+    },
+    {
+      "path": "png/scribe-horizontal-reverse-white-640.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 640,
+      "sha256": "25cab18d7d7b4be6c5b59a79cdfc0631c4c4f50fd04c7f96f0d89e815b581fde"
+    },
+    {
+      "path": "png/scribe-horizontal-reverse-white-1280.png",
+      "type": "png",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": 1280,
+      "sha256": "ef28550b30a8a64b32422ebd232df88ff9a97865345e70f6429e2c68c3d4d7b0"
+    },
+    {
+      "path": "png/scribe-stacked-reverse-white-64.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 64,
+      "sha256": "dad04828e94b4ac7dfacae894b1bf78ea8d753f31a035642752a245a89aff595"
+    },
+    {
+      "path": "png/scribe-stacked-reverse-white-96.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 96,
+      "sha256": "7d01a34494b52b698f8a360f56d64036c1b207078623c2f1ae840e8a66142d61"
+    },
+    {
+      "path": "png/scribe-stacked-reverse-white-192.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 192,
+      "sha256": "475b993c05ebbbd09d8de6814176892760db99362d76b658e63bca8dc19f5023"
+    },
+    {
+      "path": "png/scribe-stacked-reverse-white-384.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 384,
+      "sha256": "4f63a210bfbf9c06d4d95e2de15e2d2917b0b7c2e325f97df8b03d36a3fd3f11"
+    },
+    {
+      "path": "png/scribe-stacked-reverse-white-768.png",
+      "type": "png",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": 768,
+      "sha256": "d52674be5d2349993297262b535cfa6542badfa5353b734bd1e7282ee3707cb1"
+    },
+    {
+      "path": "favicon/favicon.ico",
+      "type": "ico",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "sha256": "81583de302475e29cca469eabb6c79203ef273dd428e542a90f0f888a016c72b"
+    },
+    {
+      "path": "favicon/scribe-appicon-180.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": 180,
+      "sha256": "ac770f1ca95c109676deb0830f2ca7169629089bd5928ed05b2117b1d6793b4c"
+    },
+    {
+      "path": "favicon/scribe-maskable-192.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 192,
+      "sha256": "a2d2fda1d05c6917a64c7e452c9b6f9e92791af7f32c03fc8ac912720e7ec1fd"
+    },
+    {
+      "path": "favicon/scribe-maskable-512.png",
+      "type": "png",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": 512,
+      "sha256": "ce3234c79f615102644e5fcc597f57ecb6f98abe20a20988bd7845304f1a74f4"
+    },
+    {
+      "path": "print/scribe-horizontal-primary-color.pdf",
+      "type": "pdf",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "sha256": "da05f83991b790568eb0cc5d1c70e35fecd281c806466a7a2dda1f640260c0be"
+    },
+    {
+      "path": "print/scribe-symbol-primary-color.eps",
+      "type": "eps",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "sha256": "a8dec84c473f84de9f571103ecbdf067f9826e8a96888e6dbe67d3f37cb7edb6"
+    }
+  ],
+  "deprecated": false,
+  "owners": {
+    "product": "TBD",
+    "design": "TBD",
+    "brand": "TBD",
+    "legal": "TBD"
+  },
+  "approvals": [
+    {
+      "date": "2026-12-02",
+      "role": "design",
+      "result": "pending"
+    }
+  ],
+  "restrictions": [
+    "禁止 #808080 中间灰底直接使用 Primary（1.48:1）；灰底改用 mono-black 或加纯色底。",
+    "16px 像素版在 50% 灰底不可辨，仅用于浅底/深底；灰底 favicon 使用 mono-black。",
+    "Ink 不得用于纯黑/#111 底；Paper 不得用于白/#F5F5F5 底。",
+    "Pantone 值为近似，量产前需打样确认。"
+  ]
+}
