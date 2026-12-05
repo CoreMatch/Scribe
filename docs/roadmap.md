@@ -19,7 +19,7 @@
 交付：
 
 - 冻结竞速规则、迁移范围、状态机与错误码。
-- 在 HA-Contract 注册迁移 commit/reconcile/rollback 端点。
+- 在 MC-Contract 注册迁移 commit/reconcile/rollback 端点。
 - 明确占位邮箱、Core username、固定 profile UUID 与 `skin_sync=false`。
 - 为计划端点添加临时 drift exemption，并在对应实现落地时同批移除。
 
@@ -30,7 +30,7 @@
 - 错误码全部先注册后使用。
 - ADR、知识库与契约无冲突。
 
-完成记录（2026-11-26）：HA-Contract `66b165a` 注册迁移端点、错误码与权威 `user` 契约；OpenAPI validity、business API drift/self-test、field drift 和 consumer URL 检查全部通过。Armorial `e706012` 与 HRPAuth-Yggdrasil-API `31c7a66` 落地后，计划路由的 drift exemption 已同批移除。
+完成记录（2026-11-26）：MC-Contract `66b165a` 注册迁移端点、错误码与权威 `user` 契约；OpenAPI validity、business API drift/self-test、field drift 和 consumer URL 检查全部通过。Armorial `e706012` 与 HRPAuth-Yggdrasil-API `31c7a66` 落地后，计划路由的 drift exemption 已同批移除。
 
 ## M1：Scribe 基础网关与永久绑定
 

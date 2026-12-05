@@ -149,5 +149,5 @@ Scribe 不调用 `/admin/force-bind`，不吸收 WinnerProxy 正版身份，不�
 - 运维 Runbook：`docs/runbook.md`
 - Prometheus 告警规则：`deploy/alerts.yml`
 - Roadmap：`docs/roadmap.md`
-- 权威契约：`/home/lnb/Desktop/HA/HA-Contract/docs/api/openapi/hrpauth-yggdrasil-business.yaml`
-- 外部协议标准：`/home/lnb/Desktop/HA/HA-Contract/docs/references/`
+- 权威契约：`/home/lnb/Desktop/HA/MC-Contract/docs/api/openapi/hrpauth-yggdrasil-business.yaml`
+- 外部协议标准：`/home/lnb/Desktop/HA/MC-Contract/docs/references/`

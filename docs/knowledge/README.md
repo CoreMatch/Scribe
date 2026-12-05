@@ -1,6 +1,6 @@
 # Scribe 项目知识库
 
-本知识库记录 Scribe 当前已确认的设计事实，不记录未经确认的实现猜测。权威外部契约位于 `/home/lnb/Desktop/HA/HA-Contract`；本地文档与契约冲突时，以契约为准。
+本知识库记录 Scribe 当前已确认的设计事实，不记录未经确认的实现猜测。权威外部契约位于 `/home/lnb/Desktop/HA/MC-Contract`；本地文档与契约冲突时，以契约为准。
 
 ## 索引
 
