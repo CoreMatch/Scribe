@@ -19,8 +19,16 @@ import (
 )
 
 func main() {
+	ctx := context.Background()
 	log := slog.New(slog.NewJSONHandler(os.Stdout, nil))
-	if err := run(context.Background(), log); err != nil {
+	if len(os.Args) > 1 && os.Args[1] == "profile-status" {
+		if err := runProfileStatus(ctx, os.Args[2:], os.Stdout); err != nil {
+			log.Error("profile status failed", "error", err)
+			os.Exit(1)
+		}
+		return
+	}
+	if err := run(ctx, log); err != nil {
 		log.Error("scribe stopped", "error", err)
 		os.Exit(1)
 	}

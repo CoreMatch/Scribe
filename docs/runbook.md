@@ -32,6 +32,16 @@
 9. 确认 Prometheus 可从受信任网络抓取 `/metrics`，并按实际环境修改 `deploy/alerts.yml` 的 `job="scribe"` 标签。
 10. 执行 `make verify`；发布机另执行 `make verify-container`，验证 Compose 结构、镜像构建、只读非 root 运行、纯代理转发与日志脱敏，并在预发布环境完成本文末尾的故障演练。该检查需要 Docker Compose、OpenSSL、Python 3 与 curl，不使用真实凭据。
 
+## 查询旧角色是否已在 Armorial 可用
+
+在能够直接访问新旧上游的运维主机上，使用现有的 `SCRIBE_LEGACY_BASE_URL` 和 `SCRIBE_ARMIORIAL_BASE_URL` 运行：
+
+```bash
+scribe profile-status <uuid>
+```
+
+命令先查旧上游，再用同一 UUID 查 Armorial，输出 JSON。两端都有角色时为 `available_in_both`，只有旧端时为 `pending_migration`，只有 Armorial 时为 `armorial_only`，两端都确认查无时为 `not_found`。超时、通用 404 或不匹配的角色响应会产生 `unknown`。查询结果不证明角色归属，也不能替代迁移提交记录。
+
 ## 启动与健康检查
 
 容器部署：

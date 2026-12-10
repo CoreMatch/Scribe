@@ -180,3 +180,32 @@ func testRSAKey(t *testing.T) *rsa.PrivateKey {
 func base64JSON(value string) string {
 	return base64.StdEncoding.EncodeToString([]byte(value))
 }
+
+func TestLookupDistinguishesMissingFromUnavailable(t *testing.T) {
+	for _, tc := range []struct {
+		name string
+		code int
+		body string
+		want Presence
+	}{
+		{"matching UUID", 200, `{"id":"` + testProfileID + `","name":"Player"}`, Present},
+		{"standard missing", 204, "", Absent},
+		{"Armorial missing", 404, `{"error":"ProfileNotFoundException"}`, Absent},
+		{"unrecognized route", 404, "page not found", Unknown},
+		{"upstream unavailable", 503, "", Unknown},
+		{"misrouted UUID", 200, `{"id":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","name":"Other"}`, Unknown},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			server := httptest.NewTLSServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+				w.WriteHeader(tc.code)
+				if tc.body != "" {
+					_, _ = io.WriteString(w, tc.body)
+				}
+			}))
+			defer server.Close()
+			if got := localTestClient(t, server, 1<<20).Lookup(context.Background(), testProfileID); got != tc.want {
+				t.Fatalf("Lookup = %q, want %q", got, tc.want)
+			}
+		})
+	}
+}

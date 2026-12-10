@@ -123,6 +123,45 @@ func (c *Client) FetchProfile(ctx context.Context, profileID string, publicKey *
 	return profile, textures, present, nil
 }
 
+type Presence string
+
+const (
+	Present Presence = "present"
+	Absent  Presence = "absent"
+	Unknown Presence = "unknown"
+)
+
+// Lookup reports whether the upstream serves this UUID. It does not verify
+// ownership, texture signatures, or that a migration committed.
+func (c *Client) Lookup(ctx context.Context, id string) Presence {
+	if !protocol.ValidProfileID(id) {
+		return Unknown
+	}
+	body, status, err := c.get(ctx, "/sessionserver/session/minecraft/profile/"+id, "")
+	if err != nil {
+		return Unknown
+	}
+	switch status {
+	case http.StatusNoContent:
+		return Absent
+	case http.StatusNotFound:
+		// Armorial uses a structured 404 for an unknown UUID. A generic
+		// 404 could instead mean the configured upstream has no route.
+		var response struct {
+			Error string `json:"error"`
+		}
+		if json.Unmarshal(body, &response) == nil && response.Error == "ProfileNotFoundException" {
+			return Absent
+		}
+	case http.StatusOK:
+		p, err := protocol.DecodeSignedProfile(body)
+		if err == nil && strings.EqualFold(p.ID, id) {
+			return Present
+		}
+	}
+	return Unknown
+}
+
 func (c *Client) get(ctx context.Context, path, query string) ([]byte, int, error) {
 	target := *c.baseURL
 	target.Path = path
