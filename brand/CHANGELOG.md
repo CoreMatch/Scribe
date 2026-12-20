@@ -1,3 +1,7 @@
+# Scribe 2.0.0 — 2026-12-20
+
+Approved geometric symbol, outlined lockups, application icons and vector print exports.
+
 # Changelog
 
 ## 1.0.0 — 2026-12-02

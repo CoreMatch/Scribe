@@ -1,40 +1,11 @@
 {
   "id": "scribe",
   "name": "Scribe",
-  "version": "1.0.0",
-  "updated": "2026-12-02",
-  "canonicalPath": "/home/lnb/Desktop/HA/hrpauth/Scribe/brand",
+  "version": "2.0.0",
+  "updated": "2026-12-20",
+  "canonicalPath": "hrpauth/Scribe/brand/",
   "canvas": 1000,
-  "grid": 20,
-  "liveArea": 800,
-  "keyline": "vertical-rect",
-  "stroke": 64,
-  "cornerRadius": 32,
-  "symbol": {
-    "height": 744,
-    "width": 544
-  },
-  "wordmark": {
-    "capHeight": 360,
-    "tracking": 0.0,
-    "outlined": true
-  },
-  "ratio": {
-    "symbolToCap": 2.067,
-    "gap": 0.5
-  },
-  "clearSpace": {
-    "unit": "capHeight",
-    "value": 1.0,
-    "minPx": 4
-  },
-  "minSize": {
-    "horizontal": 160,
-    "horizontalSmall": 96,
-    "stacked": 64,
-    "symbol": 24,
-    "favicon": 16
-  },
+  "grid": 10,
   "colors": {
     "primary": "#2F6F68",
     "ink": "#10141A",
@@ -46,48 +17,43 @@
     "mono-black",
     "reverse-white"
   ],
+  "symbol": {
+    "source": "source/symbol.svg"
+  },
+  "wordmark": {
+    "source": "source/wordmark.svg",
+    "outlined": true,
+    "height": 400
+  },
+  "minSize": {
+    "symbol": 16,
+    "horizontal": 96,
+    "stacked": 64,
+    "favicon": 16
+  },
+  "owners": {
+    "product": "TBD",
+    "design": "TBD",
+    "brand": "TBD",
+    "legal": "TBD"
+  },
+  "deprecated": false,
   "files": [
     {
       "path": "master/scribe-symbol-master.svg",
       "type": "svg",
       "lockup": "symbol",
       "variant": "primary-color",
-      "sha256": "2476e0ccaaa496f3afbd2e729dbee68bace1bcd7b966c5dfa78bc19f1db342fd"
-    },
-    {
-      "path": "master/scribe-horizontal-master.svg",
-      "type": "svg",
-      "lockup": "horizontal",
-      "variant": "primary-color",
-      "sha256": "b59f123c2c2a9527ed128ff042876cac6b5ca83a712279c17f24727327435f69"
-    },
-    {
-      "path": "master/scribe-stacked-master.svg",
-      "type": "svg",
-      "lockup": "stacked",
-      "variant": "primary-color",
-      "sha256": "1d6b76ad37a089046d2ce03833ca70259837caa1d94d174754d9718c2dc1d4dd"
+      "size": null,
+      "sha256": "f4a7fa882389de61203955abcf470c15aa66d0e55baa7bd90e673192fd0dc3df"
     },
     {
       "path": "svg/scribe-symbol-primary-color.svg",
       "type": "svg",
       "lockup": "symbol",
       "variant": "primary-color",
-      "sha256": "2476e0ccaaa496f3afbd2e729dbee68bace1bcd7b966c5dfa78bc19f1db342fd"
-    },
-    {
-      "path": "svg/scribe-horizontal-primary-color.svg",
-      "type": "svg",
-      "lockup": "horizontal",
-      "variant": "primary-color",
-      "sha256": "b59f123c2c2a9527ed128ff042876cac6b5ca83a712279c17f24727327435f69"
-    },
-    {
-      "path": "svg/scribe-stacked-primary-color.svg",
-      "type": "svg",
-      "lockup": "stacked",
-      "variant": "primary-color",
-      "sha256": "1d6b76ad37a089046d2ce03833ca70259837caa1d94d174754d9718c2dc1d4dd"
+      "size": null,
+      "sha256": "f4a7fa882389de61203955abcf470c15aa66d0e55baa7bd90e673192fd0dc3df"
     },
     {
       "path": "png/scribe-symbol-primary-color-16.png",
@@ -95,7 +61,7 @@
       "lockup": "symbol",
       "variant": "primary-color",
       "size": 16,
-      "sha256": "2c0ff24e8087ed8a5c29284e10db230851287920845446ed06a99f58e3b03409"
+      "sha256": "5c4edbc5eb9a0aff627a6b83d3e1de0c3418b7559760e0b398f9bc8e7060b859"
     },
     {
       "path": "png/scribe-symbol-primary-color-24.png",
@@ -103,7 +69,7 @@
       "lockup": "symbol",
       "variant": "primary-color",
       "size": 24,
-      "sha256": "5360e3ac9e3a50b9a4cdbd1ac29be4cd4eb1facd790993af58cd460dec6807dd"
+      "sha256": "f865b5ae310b12376ccad23bb09ab35596fd7f7532a3937e4be0ef58a305d10f"
     },
     {
       "path": "png/scribe-symbol-primary-color-32.png",
@@ -111,7 +77,7 @@
       "lockup": "symbol",
       "variant": "primary-color",
       "size": 32,
-      "sha256": "2c0931bcf15492aea03f0c6c70edcacabf245f13da260beb1af399eed20f04e8"
+      "sha256": "06a0078339c6f477ea06ed542f0cf0e5b2ed0cd71bab6fa5e2aff4714b8519f4"
     },
     {
       "path": "png/scribe-symbol-primary-color-48.png",
@@ -119,7 +85,7 @@
       "lockup": "symbol",
       "variant": "primary-color",
       "size": 48,
-      "sha256": "76c745323a2b172f1cf1df31b0c907257ea7bdfe32c99b100ef2c759a5ed6ff9"
+      "sha256": "38c2c7b588103a29fc3d016e741f85a4dea5e354ae7dda2c7d270f4aa7d32416"
     },
     {
       "path": "png/scribe-symbol-primary-color-64.png",
@@ -127,7 +93,7 @@
       "lockup": "symbol",
       "variant": "primary-color",
       "size": 64,
-      "sha256": "bc35f617246cb84190213cab9c119b39cd4a0de963c405b5c0be32fe2b4d64f1"
+      "sha256": "27e2a17baf1b439ba0e0aaaeb37f61cd61bbf055b858c2c53ee50c2b8a8f230c"
     },
     {
       "path": "png/scribe-symbol-primary-color-128.png",
@@ -135,7 +101,7 @@
       "lockup": "symbol",
       "variant": "primary-color",
       "size": 128,
-      "sha256": "6308c5afbe26d92846e05ef5d6306a3717573650e34f57c81578ed64ba7c7ec3"
+      "sha256": "b630038339f21468a6564714877e86c4d37018a36e2d0e11e3a6363f4749036e"
     },
     {
       "path": "png/scribe-symbol-primary-color-256.png",
@@ -143,7 +109,7 @@
       "lockup": "symbol",
       "variant": "primary-color",
       "size": 256,
-      "sha256": "1bfda9d6a590bd494d3d3e28e59a58e58b3039aea243f45963f4b78a9cf9bc65"
+      "sha256": "df1aa4de22f595996820719a988fa21c8c90fe4da96907169ebe996b7bc76850"
     },
     {
       "path": "png/scribe-symbol-primary-color-512.png",
@@ -151,7 +117,7 @@
       "lockup": "symbol",
       "variant": "primary-color",
       "size": 512,
-      "sha256": "9eee55b5a6df57c639ee6db8c9b688281b557d67df737d09e1561483ded94f98"
+      "sha256": "bfb34a10f7aa20156213ba0a28cc84377fec4af70382792611bd0b3dd2590f21"
     },
     {
       "path": "png/scribe-symbol-primary-color-1024.png",
@@ -159,7 +125,39 @@
       "lockup": "symbol",
       "variant": "primary-color",
       "size": 1024,
-      "sha256": "f60c6935f0aa9bd96b2e03a687684a7065c77c94365b318af8294a10eed9652c"
+      "sha256": "70bf80a61a4450aca252e0cb7288f1369a6af85d3710c86358639a7e9234599e"
+    },
+    {
+      "path": "print/scribe-symbol-primary-color.eps",
+      "type": "eps",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "10252c4851151560d1fbe1f73e7e8059000940c1f81d2943cde89f569c612378"
+    },
+    {
+      "path": "print/scribe-symbol-primary-color.pdf",
+      "type": "pdf",
+      "lockup": "symbol",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "cf43b59edd4bc18e41f7da1dbfdc49cc4fe31fc01eb58da3b4c236027edc1a23"
+    },
+    {
+      "path": "master/scribe-horizontal-master.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "10c46bfd7fafdee2f63a140e1d93a6db2e71480d2e5e12943d994494ea2901b8"
+    },
+    {
+      "path": "svg/scribe-horizontal-primary-color.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "10c46bfd7fafdee2f63a140e1d93a6db2e71480d2e5e12943d994494ea2901b8"
     },
     {
       "path": "png/scribe-horizontal-primary-color-96.png",
@@ -167,7 +165,7 @@
       "lockup": "horizontal",
       "variant": "primary-color",
       "size": 96,
-      "sha256": "bf99b630b69dd278f76cce35b81ec54a3f6ba501ae5419f2548f628cfd997fe8"
+      "sha256": "c8c72b6b0565d83c3cf9216ca7de7809341004fd7b81f66d9685e8dc166a6c6e"
     },
     {
       "path": "png/scribe-horizontal-primary-color-160.png",
@@ -175,7 +173,7 @@
       "lockup": "horizontal",
       "variant": "primary-color",
       "size": 160,
-      "sha256": "f40805647676bacb8b9af65c124695625a18f13df5beef98a131655d4e9a3b8b"
+      "sha256": "6c4a040acfd5183e6c03c0cf04c93a23f7b54091f0b8a40da9016f0ca755557b"
     },
     {
       "path": "png/scribe-horizontal-primary-color-320.png",
@@ -183,7 +181,7 @@
       "lockup": "horizontal",
       "variant": "primary-color",
       "size": 320,
-      "sha256": "88eaebde485255e6d791f7671b4003c3d0945f9d82ece8aacffbbb10d79014d9"
+      "sha256": "00a4f3fcd1402d972386b3405caac6018cbfddc81c91e3e40a8363f2ea3346d3"
     },
     {
       "path": "png/scribe-horizontal-primary-color-640.png",
@@ -191,7 +189,7 @@
       "lockup": "horizontal",
       "variant": "primary-color",
       "size": 640,
-      "sha256": "4f4f332359cad34bc84a5185f8676d2da9e7888da7a95549e6d08011e8da365a"
+      "sha256": "e09de86635cd86ffd4f124520ba288fb86e3f6d5692189c26c58dd46413fccf1"
     },
     {
       "path": "png/scribe-horizontal-primary-color-1280.png",
@@ -199,7 +197,39 @@
       "lockup": "horizontal",
       "variant": "primary-color",
       "size": 1280,
-      "sha256": "36f3548aae5ff3c288247e70224f87a782db22ab2b001b3c85c4f5afaec1cfe9"
+      "sha256": "cdc30d2abe676405a9f8a400b9485ec8d921fbf8ef3e61b40e0be653c79f6599"
+    },
+    {
+      "path": "print/scribe-horizontal-primary-color.eps",
+      "type": "eps",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "f9343dbeb1374e28ebaf343986df1e142dfb5e4a4ed0773759af722fe4628c81"
+    },
+    {
+      "path": "print/scribe-horizontal-primary-color.pdf",
+      "type": "pdf",
+      "lockup": "horizontal",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "0eedf3312ccc7402451aba7f22479b792820659ad86c050b15ae94c6fddb4988"
+    },
+    {
+      "path": "master/scribe-stacked-master.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "2b243c16448e49ca0a6ee582eda683b9f17568afd08a701b76a946dcae3a5bbe"
+    },
+    {
+      "path": "svg/scribe-stacked-primary-color.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "2b243c16448e49ca0a6ee582eda683b9f17568afd08a701b76a946dcae3a5bbe"
     },
     {
       "path": "png/scribe-stacked-primary-color-64.png",
@@ -207,7 +237,7 @@
       "lockup": "stacked",
       "variant": "primary-color",
       "size": 64,
-      "sha256": "396bde9fd6fa1914d047b670097dd2006b98f70f691872f34bb8ba86c6abf501"
+      "sha256": "6c7df42a2af5b4cb734111376a61c826eb2e344756d510499e5cad4f0564cedf"
     },
     {
       "path": "png/scribe-stacked-primary-color-96.png",
@@ -215,7 +245,7 @@
       "lockup": "stacked",
       "variant": "primary-color",
       "size": 96,
-      "sha256": "02fafefed4665c962f57c873b030434621c1a34e7542d45ef678ea7371a00a40"
+      "sha256": "c6571978a639c1289da6e2d2d157d751b73f1c7c704fb3a9facf578906014ca9"
     },
     {
       "path": "png/scribe-stacked-primary-color-192.png",
@@ -223,7 +253,7 @@
       "lockup": "stacked",
       "variant": "primary-color",
       "size": 192,
-      "sha256": "524115f64a901c880418352900552adfcc15389e9617eb67bc6463ea3253185d"
+      "sha256": "59aabc9295b865e61a15d4c7e7b5eea5d84640a74651ce9f217e09bc4c6e906f"
     },
     {
       "path": "png/scribe-stacked-primary-color-384.png",
@@ -231,7 +261,7 @@
       "lockup": "stacked",
       "variant": "primary-color",
       "size": 384,
-      "sha256": "ee867720b871288ed5639de36cd0c8f6c2fcbc2bfac82eb3ed15951fc4df6642"
+      "sha256": "ec55b0330199fe0549b35ea7d329d0dcb9596c15bf941fd3a972550a48d47218"
     },
     {
       "path": "png/scribe-stacked-primary-color-768.png",
@@ -239,28 +269,31 @@
       "lockup": "stacked",
       "variant": "primary-color",
       "size": 768,
-      "sha256": "74550f0d4520fc9050e83bcddcebb06098355e74fae2311073121876404924af"
+      "sha256": "a0c77162454c8af64c07c0cdf90ef9dea8fa90e93aee819c68df7015485c680c"
+    },
+    {
+      "path": "print/scribe-stacked-primary-color.eps",
+      "type": "eps",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "7e1fcfa07093abc660ec1c5d84a6798fad5e588956826ca871bc423d6819317f"
+    },
+    {
+      "path": "print/scribe-stacked-primary-color.pdf",
+      "type": "pdf",
+      "lockup": "stacked",
+      "variant": "primary-color",
+      "size": null,
+      "sha256": "74d8a1e2da5f235158e70562dd552b4b44df54397e80e49215ca6588f0c09dd0"
     },
     {
       "path": "svg/scribe-symbol-mono-black.svg",
       "type": "svg",
       "lockup": "symbol",
       "variant": "mono-black",
-      "sha256": "88f81dc003fedf7fbcf930368bb2099a0dffb758a5e0cc24cf91f26cdebbae50"
-    },
-    {
-      "path": "svg/scribe-horizontal-mono-black.svg",
-      "type": "svg",
-      "lockup": "horizontal",
-      "variant": "mono-black",
-      "sha256": "338751b2d643c193ef108805502a2a01fd89aac04f6da9391fa3999a3fd7355e"
-    },
-    {
-      "path": "svg/scribe-stacked-mono-black.svg",
-      "type": "svg",
-      "lockup": "stacked",
-      "variant": "mono-black",
-      "sha256": "2fbb8260d644481f4387242b9dbcba54941dc66a4c12be9b379d4c405935004f"
+      "size": null,
+      "sha256": "fe5c40c85b5724e90455a8644678ed11cedc653b8389cf2f0202304a1355d244"
     },
     {
       "path": "png/scribe-symbol-mono-black-16.png",
@@ -268,7 +301,7 @@
       "lockup": "symbol",
       "variant": "mono-black",
       "size": 16,
-      "sha256": "34ed424ef53b162a803b1df9963e9f9ad058773dee5b8a0532791e18c1dbceba"
+      "sha256": "311cb936873048a6de909c44d085f3107f67f28fe4c136e8afe615ae5ad139a6"
     },
     {
       "path": "png/scribe-symbol-mono-black-24.png",
@@ -276,7 +309,7 @@
       "lockup": "symbol",
       "variant": "mono-black",
       "size": 24,
-      "sha256": "04daa877dd8e3a65944c3a6d2f5f4698ddcb6e0f54ae060393c032b6c0152340"
+      "sha256": "b1b9a82793c5bf04c581239efcb09bdb3c846e22e1f7bd4ae5a705a5ebc05531"
     },
     {
       "path": "png/scribe-symbol-mono-black-32.png",
@@ -284,7 +317,7 @@
       "lockup": "symbol",
       "variant": "mono-black",
       "size": 32,
-      "sha256": "3c9244bb12e2cfa8ba0f7305e9844839b919bf27a75fdda2a8de5036690fe22f"
+      "sha256": "eaaa008b7526097bf77d8ef32774267831450ef5ecdcf667dd8b3ec75528c21d"
     },
     {
       "path": "png/scribe-symbol-mono-black-48.png",
@@ -292,7 +325,7 @@
       "lockup": "symbol",
       "variant": "mono-black",
       "size": 48,
-      "sha256": "120256a4db313c131ecb6b7940bb2bd0c4d84e348e34c0626314599d78783a54"
+      "sha256": "0295e15a5b31ad49a5a898ba61bb7a6a9685d9db35c0703ea9a12c723a636e79"
     },
     {
       "path": "png/scribe-symbol-mono-black-64.png",
@@ -300,7 +333,7 @@
       "lockup": "symbol",
       "variant": "mono-black",
       "size": 64,
-      "sha256": "9861dc20b70afb43fd44b8acd20f4c3ee8f81b0be2ebce4453a0d10c2eacde81"
+      "sha256": "780e5e2f5d01d2b7cec94385ed52f4731060102e3310dab75ddb15c8a8113f35"
     },
     {
       "path": "png/scribe-symbol-mono-black-128.png",
@@ -308,7 +341,7 @@
       "lockup": "symbol",
       "variant": "mono-black",
       "size": 128,
-      "sha256": "4df3283f88ec89b645607483402a5fba51d48531043d1f553a93cec2010e8f18"
+      "sha256": "24c8721d82a7551f98c0d015ebebe6adb8ed6cff657666dda604b2d9b48ddd99"
     },
     {
       "path": "png/scribe-symbol-mono-black-256.png",
@@ -316,7 +349,7 @@
       "lockup": "symbol",
       "variant": "mono-black",
       "size": 256,
-      "sha256": "d0e826f33d5a7bb5fe1624dbe5cbd3a4a84d0e4ab896e712c85b34db277bb83f"
+      "sha256": "30a70656c8277b1685f06bba89136dccc5690875a042468a6ca2803c704b688e"
     },
     {
       "path": "png/scribe-symbol-mono-black-512.png",
@@ -324,7 +357,7 @@
       "lockup": "symbol",
       "variant": "mono-black",
       "size": 512,
-      "sha256": "6ecfde369c47ee687130c7abd5c75c8c773cee04c0286860846b7a6bfda88621"
+      "sha256": "f54e415fe9e3f97eb994669576d43d76e3f3d6504f7fc6db8775cbc368935f96"
     },
     {
       "path": "png/scribe-symbol-mono-black-1024.png",
@@ -332,7 +365,31 @@
       "lockup": "symbol",
       "variant": "mono-black",
       "size": 1024,
-      "sha256": "1a283cb93a7d459152585de4c7d91b9af2867aa872778311ec27c067b91ca468"
+      "sha256": "a2d7a51f224404735e734e99d50b01c839d2451815fcf0c3c0a51a7f883aba8f"
+    },
+    {
+      "path": "print/scribe-symbol-mono-black.eps",
+      "type": "eps",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": null,
+      "sha256": "1a3b75d58f3759331d00190c6df41e539671c63bc4632bcd42654668570a24da"
+    },
+    {
+      "path": "print/scribe-symbol-mono-black.pdf",
+      "type": "pdf",
+      "lockup": "symbol",
+      "variant": "mono-black",
+      "size": null,
+      "sha256": "308167a9e54beaa22ec48fa9b21e73efd06e02fbcb8c35753022826bdda3d404"
+    },
+    {
+      "path": "svg/scribe-horizontal-mono-black.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": null,
+      "sha256": "48d76c9169248736d873bff786d652cb739239eb43f040f266f6a0138c2e69af"
     },
     {
       "path": "png/scribe-horizontal-mono-black-96.png",
@@ -340,7 +397,7 @@
       "lockup": "horizontal",
       "variant": "mono-black",
       "size": 96,
-      "sha256": "f5956a9ff664182ff3c12b8e5dc104678ef65521c5aebe2c1ee5f242358d88fb"
+      "sha256": "6ff5fa6caf59d02a4d5a55758700cb6cb5c3b9749f3d7171043998449145485d"
     },
     {
       "path": "png/scribe-horizontal-mono-black-160.png",
@@ -348,7 +405,7 @@
       "lockup": "horizontal",
       "variant": "mono-black",
       "size": 160,
-      "sha256": "4d9e12a90ce0e2dbe742f30ba9b116182b26750f672fb3e40edd7ce950d87b3c"
+      "sha256": "a91e27626b4237b4ac7900ae67f786ee386abcd29117ea245692be5b027d5aa9"
     },
     {
       "path": "png/scribe-horizontal-mono-black-320.png",
@@ -356,7 +413,7 @@
       "lockup": "horizontal",
       "variant": "mono-black",
       "size": 320,
-      "sha256": "9e568aa1ee042ac2e3e5f740ea9ba5485d885a1c1d884fef7abe684977ea6823"
+      "sha256": "ffbe967d0a4ccd9d5d6f93a66cd0a519a6f1aa5ee27aaa0cd1bdc85512936e7c"
     },
     {
       "path": "png/scribe-horizontal-mono-black-640.png",
@@ -364,7 +421,7 @@
       "lockup": "horizontal",
       "variant": "mono-black",
       "size": 640,
-      "sha256": "1f5fff5cd84561733b331739d27d41eef7d8bb9d41ac0a2a5605c0702c228731"
+      "sha256": "8bf1b030c358c56b82e77053c381a88b0f228416bc509b2edf57490359edb1eb"
     },
     {
       "path": "png/scribe-horizontal-mono-black-1280.png",
@@ -372,7 +429,31 @@
       "lockup": "horizontal",
       "variant": "mono-black",
       "size": 1280,
-      "sha256": "9524e74f780dcd2fcc0f0e52eb35042d6344d43a314b6743645594ca8a73d1f3"
+      "sha256": "9416e040f16f3cd39cc6bb487aa7dfd2f2042cc88c4fc54604db40e9cdcf7a19"
+    },
+    {
+      "path": "print/scribe-horizontal-mono-black.eps",
+      "type": "eps",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": null,
+      "sha256": "9c3c313c17a3e9acc2405c373c3bca5732f1c6d51386f5e7e02846fb08d68fde"
+    },
+    {
+      "path": "print/scribe-horizontal-mono-black.pdf",
+      "type": "pdf",
+      "lockup": "horizontal",
+      "variant": "mono-black",
+      "size": null,
+      "sha256": "49863a7280f44875184285face3570ea97475e5bd94245c6e38a26a89c78a0c4"
+    },
+    {
+      "path": "svg/scribe-stacked-mono-black.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": null,
+      "sha256": "cc277b3eaf9a3f8667f59f6efab1a95990625cd1f42c0d44826b8c42e08d92f8"
     },
     {
       "path": "png/scribe-stacked-mono-black-64.png",
@@ -380,7 +461,7 @@
       "lockup": "stacked",
       "variant": "mono-black",
       "size": 64,
-      "sha256": "99d8f75c4443259ffe775ba944861d09292f5c5a9dd32e55a268efb4d9b4382a"
+      "sha256": "cabf1981fb47e41b99df5d53bb0475e2ea2df034c672e025a0154a798854aece"
     },
     {
       "path": "png/scribe-stacked-mono-black-96.png",
@@ -388,7 +469,7 @@
       "lockup": "stacked",
       "variant": "mono-black",
       "size": 96,
-      "sha256": "23704c48d30a001432b4fc52eede078c06846dba404f963f7ba557774bbbf05b"
+      "sha256": "93ed075f7e37f0e2cbb08ea018dbf105ff30a53dd76b0b4b78b06e36d077fdfd"
     },
     {
       "path": "png/scribe-stacked-mono-black-192.png",
@@ -396,7 +477,7 @@
       "lockup": "stacked",
       "variant": "mono-black",
       "size": 192,
-      "sha256": "38b0db06b924caf13282d3a17893c6eae2ea72cce31f6497159393661d471aa3"
+      "sha256": "00c06e130302441d50b5cbf0f17ca2f8ab3b16fbeb9cb385fe3af613b34c205c"
     },
     {
       "path": "png/scribe-stacked-mono-black-384.png",
@@ -404,7 +485,7 @@
       "lockup": "stacked",
       "variant": "mono-black",
       "size": 384,
-      "sha256": "b72a45696043fb221602ce0366822357fd7a597428e7283ee4aee97d97c492f8"
+      "sha256": "33925f1f3d21db33971c201a213e83d14eec477ce0ebc0deca4f3ddfb4787787"
     },
     {
       "path": "png/scribe-stacked-mono-black-768.png",
@@ -412,28 +493,31 @@
       "lockup": "stacked",
       "variant": "mono-black",
       "size": 768,
-      "sha256": "5692d00304603fa23e6529770a4c88c255c917d8318b9f87cd0daf3a1845d1f8"
+      "sha256": "f8befdad66c4ab11214389efdc50696be8062e2318da4d059d81ce9e1a3cd298"
+    },
+    {
+      "path": "print/scribe-stacked-mono-black.eps",
+      "type": "eps",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": null,
+      "sha256": "2f5226b44145ccf0bfa5a655b2259bb24a8cc8c6b5b33dd2cf1a5516b4a98875"
+    },
+    {
+      "path": "print/scribe-stacked-mono-black.pdf",
+      "type": "pdf",
+      "lockup": "stacked",
+      "variant": "mono-black",
+      "size": null,
+      "sha256": "c5c57bf82fefc262f3fce886d335273d9dd372175099a19bd36ed134095e9710"
     },
     {
       "path": "svg/scribe-symbol-reverse-white.svg",
       "type": "svg",
       "lockup": "symbol",
       "variant": "reverse-white",
-      "sha256": "6ea234decf28e409fce7e5ff964847b8a240c0c76c1a477f32a2a5befa2bd1dc"
-    },
-    {
-      "path": "svg/scribe-horizontal-reverse-white.svg",
-      "type": "svg",
-      "lockup": "horizontal",
-      "variant": "reverse-white",
-      "sha256": "487ae0f9d4a8bd8ac841e4d0eef72f239a1f39609387e6a0c7681009362142d6"
-    },
-    {
-      "path": "svg/scribe-stacked-reverse-white.svg",
-      "type": "svg",
-      "lockup": "stacked",
-      "variant": "reverse-white",
-      "sha256": "073f2a2c65626176c107f69b241456f2d02dfd491f153b43b972e24d91ff14dd"
+      "size": null,
+      "sha256": "74fd14eccf709c80ce620b57f5ba9729ea1fe34a7601ddce854760b69babc1a3"
     },
     {
       "path": "png/scribe-symbol-reverse-white-16.png",
@@ -441,7 +525,7 @@
       "lockup": "symbol",
       "variant": "reverse-white",
       "size": 16,
-      "sha256": "45a90d10ff9ca7387e3e9b58957cffd9e3b12f52a3f2774c60d866c6944f0030"
+      "sha256": "7b5ef3f01a09d1e7495c248d0662d26246af53d087ab257ac79455b729d84bb2"
     },
     {
       "path": "png/scribe-symbol-reverse-white-24.png",
@@ -449,7 +533,7 @@
       "lockup": "symbol",
       "variant": "reverse-white",
       "size": 24,
-      "sha256": "f6eedc84de076354d0571f0a77b68ffc3ef746cb97d3cbeb4b6e0e6e912ea5b8"
+      "sha256": "38ed650fcab538a3d0c4a95f5c139c0338a4c343908c900036c2d2e74e557d1c"
     },
     {
       "path": "png/scribe-symbol-reverse-white-32.png",
@@ -457,7 +541,7 @@
       "lockup": "symbol",
       "variant": "reverse-white",
       "size": 32,
-      "sha256": "74ec8fd2b1eb3d30f8b7a3182f6da2513aed8f0f659b33f12ac8cc976dfee48f"
+      "sha256": "6102cf4012957799089bfb509384741e7a44a234f45c9ea5afacde9f0d73f909"
     },
     {
       "path": "png/scribe-symbol-reverse-white-48.png",
@@ -465,7 +549,7 @@
       "lockup": "symbol",
       "variant": "reverse-white",
       "size": 48,
-      "sha256": "123dd6891f8ef8d0cedfbd17cd61b1a412edfd1f914cbb7618b5e72345ff96d0"
+      "sha256": "3c46080561a63e20c93809f7ef08586abb952e4b23a088cfbf45e8b62e7446a5"
     },
     {
       "path": "png/scribe-symbol-reverse-white-64.png",
@@ -473,7 +557,7 @@
       "lockup": "symbol",
       "variant": "reverse-white",
       "size": 64,
-      "sha256": "d7afeefbc07b30f675e201697e7f8743ad6fa423e49c0862009070585636429f"
+      "sha256": "760ce548d340638c779819d29af7df8bc024e66cccb2143b036200d50e2b819d"
     },
     {
       "path": "png/scribe-symbol-reverse-white-128.png",
@@ -481,7 +565,7 @@
       "lockup": "symbol",
       "variant": "reverse-white",
       "size": 128,
-      "sha256": "3eef1a6f31168f6bb94966b2847778596642cc708484418da399491cd8f3fda1"
+      "sha256": "12a1117c4db19e1d38d246b9ffe153759da5ba5bc2dcd7552dc1c0e684aae830"
     },
     {
       "path": "png/scribe-symbol-reverse-white-256.png",
@@ -489,7 +573,7 @@
       "lockup": "symbol",
       "variant": "reverse-white",
       "size": 256,
-      "sha256": "4f65603a9fd5992829e4a5bd8f31df0c8c9e0449affc20405ea60f37ba83702c"
+      "sha256": "dce2d25f3822c96808f81b4a3fa5d0511d9aa79d23874aae6030d562d48c16ff"
     },
     {
       "path": "png/scribe-symbol-reverse-white-512.png",
@@ -497,7 +581,7 @@
       "lockup": "symbol",
       "variant": "reverse-white",
       "size": 512,
-      "sha256": "d408ab3ebacab7c73707fc11bee81c3ad31787cdc307f6252fdf2ce795dfa46d"
+      "sha256": "94347e809c172c3418e69dcd5df78afdd611d1b515a307b77f1e45b4f30f6494"
     },
     {
       "path": "png/scribe-symbol-reverse-white-1024.png",
@@ -505,7 +589,31 @@
       "lockup": "symbol",
       "variant": "reverse-white",
       "size": 1024,
-      "sha256": "dcc31dfabc4a7170a279543f0190ec067451aca9d0ab0b1e13f89d9296e9b21d"
+      "sha256": "ba68f0492465357ece660a432e64fe51c6feecef7d8321494412f5b27077b68a"
+    },
+    {
+      "path": "print/scribe-symbol-reverse-white.eps",
+      "type": "eps",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": null,
+      "sha256": "82db041a913c7ce8531dd1c6a2ad8dc4c2ad7fa954725d4d4f8b45d7b38550b5"
+    },
+    {
+      "path": "print/scribe-symbol-reverse-white.pdf",
+      "type": "pdf",
+      "lockup": "symbol",
+      "variant": "reverse-white",
+      "size": null,
+      "sha256": "cd042501cc99f36ef3f9d05f213c8ed0163c553973ffb6ba8e25fbf228e44d25"
+    },
+    {
+      "path": "svg/scribe-horizontal-reverse-white.svg",
+      "type": "svg",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": null,
+      "sha256": "da469c78469a41bc1f3a2d26e849354a7d38fddbc3aa82a9f8d34f3767c2ab16"
     },
     {
       "path": "png/scribe-horizontal-reverse-white-96.png",
@@ -513,7 +621,7 @@
       "lockup": "horizontal",
       "variant": "reverse-white",
       "size": 96,
-      "sha256": "2c9cc82b3fd0d36c324c344deaa3f157849fc932b5d6687065f49e42d02b1520"
+      "sha256": "07014ad5d7d1d6382daf983674f00ba5ab14c6c475176452f2ac82117b464736"
     },
     {
       "path": "png/scribe-horizontal-reverse-white-160.png",
@@ -521,7 +629,7 @@
       "lockup": "horizontal",
       "variant": "reverse-white",
       "size": 160,
-      "sha256": "b69ac96eef5df0400ac43ee873f0d5589d8d8afa68a9c8510ed6766feee80516"
+      "sha256": "12d782a4933ff7fbde033e948bfcbe642c426999923799f4372f8a0686bc67c5"
     },
     {
       "path": "png/scribe-horizontal-reverse-white-320.png",
@@ -529,7 +637,7 @@
       "lockup": "horizontal",
       "variant": "reverse-white",
       "size": 320,
-      "sha256": "43a25f435ef3d7dcabbb31a098a6e1ae132bf6ce21240b5ae1f29ba386965737"
+      "sha256": "02ee2231ed58de8ad65f943d5667773c577f4116164dc6bb87f533b459698c6c"
     },
     {
       "path": "png/scribe-horizontal-reverse-white-640.png",
@@ -537,7 +645,7 @@
       "lockup": "horizontal",
       "variant": "reverse-white",
       "size": 640,
-      "sha256": "25cab18d7d7b4be6c5b59a79cdfc0631c4c4f50fd04c7f96f0d89e815b581fde"
+      "sha256": "d3b118abb940a4a4f2795da79c8c72ae9507273b7928dcaddc958c25ca003698"
     },
     {
       "path": "png/scribe-horizontal-reverse-white-1280.png",
@@ -545,7 +653,31 @@
       "lockup": "horizontal",
       "variant": "reverse-white",
       "size": 1280,
-      "sha256": "ef28550b30a8a64b32422ebd232df88ff9a97865345e70f6429e2c68c3d4d7b0"
+      "sha256": "574d0e699d8ac1000a9a7c4a44d4cba496dbd37af2c6baa353018f8fcb15ef13"
+    },
+    {
+      "path": "print/scribe-horizontal-reverse-white.eps",
+      "type": "eps",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": null,
+      "sha256": "0dd6671bf51b835e2389c5dc2eaaa986e32099c7cd157de601c74e95013140b7"
+    },
+    {
+      "path": "print/scribe-horizontal-reverse-white.pdf",
+      "type": "pdf",
+      "lockup": "horizontal",
+      "variant": "reverse-white",
+      "size": null,
+      "sha256": "7af411f37b50472a16d0af4fc6eaf8e17dfddd5e45bfac16b13ce6bb4ccdd7ee"
+    },
+    {
+      "path": "svg/scribe-stacked-reverse-white.svg",
+      "type": "svg",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": null,
+      "sha256": "c152b869a83607c529fc5cb9ef420ac412a6f8567548b3a023ccf5d756560ef7"
     },
     {
       "path": "png/scribe-stacked-reverse-white-64.png",
@@ -553,7 +685,7 @@
       "lockup": "stacked",
       "variant": "reverse-white",
       "size": 64,
-      "sha256": "dad04828e94b4ac7dfacae894b1bf78ea8d753f31a035642752a245a89aff595"
+      "sha256": "11486d3997bd04c6bc8dd2811be1bef0dcf01b7a4f761e4c184d30403b8dcd04"
     },
     {
       "path": "png/scribe-stacked-reverse-white-96.png",
@@ -561,7 +693,7 @@
       "lockup": "stacked",
       "variant": "reverse-white",
       "size": 96,
-      "sha256": "7d01a34494b52b698f8a360f56d64036c1b207078623c2f1ae840e8a66142d61"
+      "sha256": "fc02fcb2b238d7955751efe3fb1ab81f48061adc220f285ccff10c1d122525d2"
     },
     {
       "path": "png/scribe-stacked-reverse-white-192.png",
@@ -569,7 +701,7 @@
       "lockup": "stacked",
       "variant": "reverse-white",
       "size": 192,
-      "sha256": "475b993c05ebbbd09d8de6814176892760db99362d76b658e63bca8dc19f5023"
+      "sha256": "f625f45ea4dfdbc665989766e990518a9b02b3121fadad19243e8889fbaa6560"
     },
     {
       "path": "png/scribe-stacked-reverse-white-384.png",
@@ -577,7 +709,7 @@
       "lockup": "stacked",
       "variant": "reverse-white",
       "size": 384,
-      "sha256": "4f63a210bfbf9c06d4d95e2de15e2d2917b0b7c2e325f97df8b03d36a3fd3f11"
+      "sha256": "7d8d1f0f9241734e673866bdf721f005e7ddffb77e2ac835c5664dbe311a8529"
     },
     {
       "path": "png/scribe-stacked-reverse-white-768.png",
@@ -585,72 +717,55 @@
       "lockup": "stacked",
       "variant": "reverse-white",
       "size": 768,
-      "sha256": "d52674be5d2349993297262b535cfa6542badfa5353b734bd1e7282ee3707cb1"
+      "sha256": "3dcf5466698142243a6725018161c2e91b1be14db85449be98f7e5053d856209"
     },
     {
-      "path": "favicon/favicon.ico",
-      "type": "ico",
-      "lockup": "symbol",
-      "variant": "primary-color",
-      "sha256": "81583de302475e29cca469eabb6c79203ef273dd428e542a90f0f888a016c72b"
+      "path": "print/scribe-stacked-reverse-white.eps",
+      "type": "eps",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": null,
+      "sha256": "77fb7c7f2db4ce89ba4a672d6ea69e2aa03ea010cbaec6264d8c484483dfc543"
+    },
+    {
+      "path": "print/scribe-stacked-reverse-white.pdf",
+      "type": "pdf",
+      "lockup": "stacked",
+      "variant": "reverse-white",
+      "size": null,
+      "sha256": "b0e7c543170ed8da5b35e03519dc45a6f4f01237287ff9fe574a83e04829788e"
     },
     {
       "path": "favicon/scribe-appicon-180.png",
       "type": "png",
-      "lockup": "symbol",
+      "lockup": "icon",
       "variant": "primary-color",
       "size": 180,
-      "sha256": "ac770f1ca95c109676deb0830f2ca7169629089bd5928ed05b2117b1d6793b4c"
+      "sha256": "14a0f2aa4d12e115fd7525ddbea967802e2f23d714d29a54808cecb7453f8cf5"
     },
     {
       "path": "favicon/scribe-maskable-192.png",
       "type": "png",
-      "lockup": "symbol",
-      "variant": "reverse-white",
+      "lockup": "icon",
+      "variant": "primary-color",
       "size": 192,
-      "sha256": "a2d2fda1d05c6917a64c7e452c9b6f9e92791af7f32c03fc8ac912720e7ec1fd"
+      "sha256": "a5b6dc7554c83d9f7c1bdd8eb2f61eb65dcd209ccf2e55e906f7f7e007e0654f"
     },
     {
       "path": "favicon/scribe-maskable-512.png",
       "type": "png",
-      "lockup": "symbol",
-      "variant": "reverse-white",
+      "lockup": "icon",
+      "variant": "primary-color",
       "size": 512,
-      "sha256": "ce3234c79f615102644e5fcc597f57ecb6f98abe20a20988bd7845304f1a74f4"
+      "sha256": "446fddefc57c2eee3baa36c71b93e7c6ac186a513221775412da3905017708b7"
     },
     {
-      "path": "print/scribe-horizontal-primary-color.pdf",
-      "type": "pdf",
-      "lockup": "horizontal",
+      "path": "favicon/favicon.ico",
+      "type": "ico",
+      "lockup": "icon",
       "variant": "primary-color",
-      "sha256": "da05f83991b790568eb0cc5d1c70e35fecd281c806466a7a2dda1f640260c0be"
-    },
-    {
-      "path": "print/scribe-symbol-primary-color.eps",
-      "type": "eps",
-      "lockup": "symbol",
-      "variant": "primary-color",
-      "sha256": "a8dec84c473f84de9f571103ecbdf067f9826e8a96888e6dbe67d3f37cb7edb6"
+      "size": null,
+      "sha256": "59e1bf4e61c4865cf3125bd7095a25ae69cc3c27533fd37624abb5393088a658"
     }
-  ],
-  "deprecated": false,
-  "owners": {
-    "product": "TBD",
-    "design": "TBD",
-    "brand": "TBD",
-    "legal": "TBD"
-  },
-  "approvals": [
-    {
-      "date": "2026-12-02",
-      "role": "design",
-      "result": "pending"
-    }
-  ],
-  "restrictions": [
-    "禁止 #808080 中间灰底直接使用 Primary（1.48:1）；灰底改用 mono-black 或加纯色底。",
-    "16px 像素版在 50% 灰底不可辨，仅用于浅底/深底；灰底 favicon 使用 mono-black。",
-    "Ink 不得用于纯黑/#111 底；Paper 不得用于白/#F5F5F5 底。",
-    "Pantone 值为近似，量产前需打样确认。"
   ]
 }

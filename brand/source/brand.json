@@ -1,0 +1,41 @@
+{
+  "id": "scribe",
+  "name": "Scribe",
+  "version": "2.0.0",
+  "updated": "2026-12-20",
+  "canonicalPath": "hrpauth/Scribe/brand/",
+  "canvas": 1000,
+  "grid": 10,
+  "colors": {
+    "primary": "#2F6F68",
+    "ink": "#10141A",
+    "paper": "#E9EDF3",
+    "accent": null
+  },
+  "variants": [
+    "primary-color",
+    "mono-black",
+    "reverse-white"
+  ],
+  "symbol": {
+    "source": "source/symbol.svg"
+  },
+  "wordmark": {
+    "source": "source/wordmark.svg",
+    "outlined": true,
+    "height": 400
+  },
+  "minSize": {
+    "symbol": 16,
+    "horizontal": 96,
+    "stacked": 64,
+    "favicon": 16
+  },
+  "owners": {
+    "product": "TBD",
+    "design": "TBD",
+    "brand": "TBD",
+    "legal": "TBD"
+  },
+  "deprecated": false
+}
